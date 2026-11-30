@@ -1,5 +1,6 @@
 Flask
 PyJWT
 cryptography
+argon2-cffi
 pytest
 coverage
